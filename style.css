@@ -1,0 +1,154 @@
+body { 
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; 
+    background-color: #f0f4f8; 
+    color: #2d3748; 
+    margin: 0; 
+    padding: 0;
+    line-height: 1.6; 
+}
+
+header { 
+    background-color: #ffffff;
+    text-align: center; 
+    padding: 30px 20px;
+}
+
+h1 { 
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 45px; 
+    margin: 0 0 10px 0; 
+    color: #385675; 
+}
+
+.subtitle { 
+    margin: 0; 
+    color: #718096;
+    font-size: 1.1rem; 
+}
+
+.navbar { 
+    background-color: #00264d; 
+    position: sticky; 
+    top: 0; 
+    z-index: 100; 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+}
+
+.navbar ul { 
+    list-style-type: none; 
+    display: flex; 
+    justify-content: center; 
+    margin: 0; 
+    padding: 0; 
+}
+
+.navbar li { 
+    display: inline-block;
+}
+
+.navbar a { 
+    display: block; 
+    color: #e2e8f0; 
+    padding: 16px 24px; 
+    text-decoration: none; 
+    font-weight: 600; 
+    font-size: 16px;
+    text-align: center;
+    transition: all 0.2s ease-in-out; 
+}
+
+.navbar a:hover { 
+    background-color: #328cc1; 
+    color: #ffffff; 
+}
+
+main, .content-wrapper { 
+    max-width: 750px; 
+    margin: 2.5rem auto; 
+    padding: 25px; 
+    background: #ffffff; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+h3, h2 { 
+    font-size: 30px; 
+    margin-top: 0;
+    margin-bottom: 0.5em; 
+    color: #385675; 
+    text-align: center; 
+}
+
+p { 
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+    font-size: 18px; 
+    line-height: 1.7; 
+    margin: 20px 0; 
+    text-align: center; 
+    padding: 0 20px;
+}
+
+img { 
+    display: block; 
+    max-width: 100%; 
+    height: auto; 
+    max-height: 400px;
+    object-fit: cover;
+    margin: 15px auto; 
+    border-radius: 8px; 
+}
+
+.history-section { 
+    padding: 1rem 0; 
+}
+
+.history-list { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+    position: relative; 
+}
+
+.history-list::before { 
+    content: ''; 
+    position: absolute; 
+    top: 0; 
+    bottom: 0; 
+    left: 20px; 
+    width: 2px; 
+    background-color: #e2e8f0; 
+}
+
+.history-list li { 
+    position: relative; 
+    display: flex; 
+    gap: 1.5rem; 
+    margin-bottom: 2rem; 
+}
+
+.timeline-badge { 
+    background-color: #328cc1; 
+    color: white; 
+    width: 42px; 
+    height: 42px; 
+    border-radius: 50%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-weight: bold; 
+    z-index: 2; 
+    box-shadow: 0 0 0 4px #fff; 
+}
+
+.timeline-content { 
+    background-color: #f8fafc; 
+    padding: 1.25rem; 
+    border-radius: 8px; 
+    border: 1px solid #e2e8f0; 
+    flex-grow: 1; 
+    transition: transform 0.2s ease; 
+}
+
+.timeline-content:hover { 
+    transform: translateY(-2px); 
+}
